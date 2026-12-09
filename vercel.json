@@ -1,0 +1,248 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/about-us",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/company",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/services",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/private-credit",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/private-equity",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/lenders",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/sponsors",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/workout",
+      "destination": "/#workout",
+      "permanent": false
+    },
+    {
+      "source": "/workouts",
+      "destination": "/#workout",
+      "permanent": false
+    },
+    {
+      "source": "/workout-support",
+      "destination": "/#workout",
+      "permanent": false
+    },
+    {
+      "source": "/turnaround",
+      "destination": "/#workout",
+      "permanent": false
+    },
+    {
+      "source": "/commercial-diligence",
+      "destination": "/#commercial-diligence",
+      "permanent": false
+    },
+    {
+      "source": "/commercial-due-diligence",
+      "destination": "/#commercial-diligence",
+      "permanent": false
+    },
+    {
+      "source": "/diligence",
+      "destination": "/#commercial-diligence",
+      "permanent": false
+    },
+    {
+      "source": "/cdd",
+      "destination": "/#commercial-diligence",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio-monitoring",
+      "destination": "/#portfolio-monitoring",
+      "permanent": false
+    },
+    {
+      "source": "/monitoring",
+      "destination": "/#portfolio-monitoring",
+      "permanent": false
+    },
+    {
+      "source": "/covenant-monitoring",
+      "destination": "/#portfolio-monitoring",
+      "permanent": false
+    },
+    {
+      "source": "/microsoft-365",
+      "destination": "/#microsoft-365",
+      "permanent": false
+    },
+    {
+      "source": "/m365",
+      "destination": "/#microsoft-365",
+      "permanent": false
+    },
+    {
+      "source": "/microsoft",
+      "destination": "/#microsoft-365",
+      "permanent": false
+    },
+    {
+      "source": "/deployment",
+      "destination": "/#microsoft-365",
+      "permanent": false
+    },
+    {
+      "source": "/how-it-works",
+      "destination": "/#microsoft-365",
+      "permanent": false
+    },
+    {
+      "source": "/security",
+      "destination": "/#microsoft-365",
+      "permanent": false
+    },
+    {
+      "source": "/faq",
+      "destination": "/#questions",
+      "permanent": false
+    },
+    {
+      "source": "/faqs",
+      "destination": "/#questions",
+      "permanent": false
+    },
+    {
+      "source": "/questions",
+      "destination": "/#questions",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/pilot",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/pricing",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/get-started",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/demo",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/samples",
+      "destination": "/#contact",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ]
+}

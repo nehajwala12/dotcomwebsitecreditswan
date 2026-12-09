@@ -1,0 +1,96 @@
+# CreditSwan
+
+> CreditSwan is an AI deployment company for private credit. It runs commercial diligence before a deal and portfolio monitoring after it, inside a lender’s own Microsoft 365, and it runs workouts as a full service when a deal goes wrong, with an analysis of the whole company, a turnaround plan and fiduciary roles. Private equity firms use the same services on the companies they buy and own.
+
+Live today with dozens of private credit and private equity firms across the US and Europe. Contact: sales@creditswan.com.
+
+The site is one page: https://creditswan.com/
+
+## Services
+
+- [Workout](https://creditswan.com/#workout): Full-service support for a company in trouble, for its lenders or its owners. CreditSwan analyzes the financial, commercial and functional sides of the business, builds the plan to turn it around, and supports the path the workout takes, whether an amendment, a restructuring, a sale or a wind-down. CreditSwan takes a fiduciary role when the situation calls for one.
+- [Commercial diligence](https://creditswan.com/#commercial-diligence): Commercial due diligence for a fixed fee, for a lender before it lends or a private equity firm before it buys. CreditSwan tests each claim in the investment case against the company’s records and outside evidence, and delivers a diligence file with a source behind every figure inside the client’s own Microsoft 365.
+- [Portfolio monitoring](https://creditswan.com/#portfolio-monitoring): Portfolio monitoring for lenders and owners. Every reporting period CreditSwan recalculates each covenant on the credit agreement’s own definitions, checks each board pack against plan, and reports the exceptions with their evidence. The client’s analyst signs off, and the result is filed in the client’s own Microsoft 365.
+
+## What a workout covers
+
+- Financial analysis: Cash, earnings, capital and covenants.
+- Commercial analysis: Demand, customers, price and channels.
+- Functional analysis: Operations, people, supply and sites.
+- The plan: CreditSwan builds the plan to turn the company around on figures it has checked.
+- The path: CreditSwan supports the path the workout takes, whether an amendment, a restructuring, a sale or a wind-down.
+- The role: CreditSwan takes a fiduciary role when the situation calls for one.
+
+## Where it runs
+
+- [Inside your Microsoft 365](https://creditswan.com/#microsoft-365): CreditSwan runs in the client’s own Microsoft 365 and Azure, under the client’s identity, access and retention policies. AI reads the documents, code does the arithmetic, and the client’s analyst signs off every figure.
+- Full service: Our team runs the checks for you.
+- Self-serve: We install it and your team runs the checks, with our support.
+
+## How the services fit together
+
+One file follows the deal: the checks agreed in diligence run again every reporting period, and those figures are where a workout starts. The best workout is the one you avoid.
+
+## Worked examples
+
+Every company and figure in the worked examples is invented.
+
+- Workout, financial side. Minimum liquidity: forecast $2.1M, tied to bank $0.4M, covenant $1.0M. The forecast counted receipts that were already in the bank.
+- Workout, commercial side. Price increase: in the plan 6.0%, invoiced 2.5%, needed 4.0%. Most customers were still billed at last year’s prices.
+- Workout, functional side. Hours per job: standard 6.0h, timesheets 7.4h, break-even 6.8h. Rework was booked to overhead, not to the jobs.
+- Commercial diligence. Stated retention of 94% tested at 88%.
+- Portfolio monitoring. Reported leverage of 3.40x recalculated at 3.88x.
+
+## Questions and answers
+
+### What is CreditSwan?
+
+CreditSwan is an AI deployment company for private credit. We run commercial diligence before a deal and portfolio monitoring after it, inside your firm’s own Microsoft 365, and we run workouts as a full service when a deal goes wrong. Private equity firms use the same services on the companies they buy and own.
+
+### What is workout as a service?
+
+Workout as a service is full-service support for a company in trouble, for its lenders or its owners. CreditSwan analyzes the financial, commercial and functional sides of the business, builds the plan to turn it around and supports the path the workout takes, whether an amendment, a restructuring, a sale or a wind-down. CreditSwan also takes a fiduciary role when the situation calls for one.
+
+### Does CreditSwan take fiduciary roles?
+
+Yes. In a workout, CreditSwan takes a fiduciary role when the situation calls for one, alongside the analysis and the turnaround plan.
+
+### What is commercial diligence as a service?
+
+Commercial diligence as a service is commercial due diligence, often shortened to CDD, done for a fixed fee. We test each claim in the investment case against the company’s records and outside evidence, and deliver a diligence file with a source behind every figure.
+
+### How do the three services fit together?
+
+One file follows the deal. The checks agreed in diligence run again every reporting period, and those figures are where a workout starts. You can start with any one of the three.
+
+### Does AI calculate the covenants?
+
+No. Code calculates every figure on the credit agreement’s own definitions, so the result can be repeated and audited. AI reads the documents and drafts the notes. Your analyst signs off before anything is final.
+
+### Where does our data go?
+
+Your data stays in your Microsoft 365 and Azure. Files sit in your SharePoint under your identity, access and retention policies, and the AI models run through your own Azure subscription.
+
+### How is this different from portfolio monitoring software?
+
+Software gives your team another system to run. CreditSwan works inside the Microsoft 365 you already have, and our team can run the checks for you. There is no new platform and no per-seat fee.
+
+### Does CreditSwan work with private equity firms?
+
+Yes. Private equity firms use the same three services as owners: a workout when a portfolio company is in trouble, commercial diligence before they buy, and each board pack checked against plan.
+
+### How is CreditSwan priced?
+
+CreditSwan charges a fixed fee for a fixed scope on commercial diligence and monitoring. A workout is scoped and priced with you before work starts. There is no per-seat fee, and Microsoft bills AI usage to your own Azure subscription.
+
+## How to start
+
+Start with one workout, one deal or three companies.
+
+- One workout: A full analysis of one company in trouble, financial, commercial and functional, and the plan to turn it around.
+- One deal: A diligence file on one live deal.
+- Three companies: A 30-day monitoring pilot on three of your portfolio companies.
+
+Each starts with an email to sales@creditswan.com.
+
+Or talk it through first, on a call. Book a call: https://calendar.app.google/aes5Bfci6tvsKBov5
